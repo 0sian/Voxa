@@ -11,7 +11,7 @@ Paste a feed URL. Your shows live in the order you choose. No search, no browse,
 [![Android](https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white)](#build-it)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-UI-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
-[![Media3](https://img.shields.io/badge/Media3-ExoPlayer-C9EB4A)](https://developer.android.com/media/media3)
+[![Media3](https://img.shields.io/badge/Media3-ExoPlayer-FF5A1F)](https://developer.android.com/media/media3)
 [![RSS](https://img.shields.io/badge/RSS-first-F26522?logo=rss&logoColor=white)](#features)
 
 <br />
@@ -45,7 +45,7 @@ Paste a feed URL. Your shows live in the order you choose. No search, no browse,
 - **Android Auto**: Voxa is a media library (Podcasts → shows → episodes), and playing from the car resumes and queues the rest.
 
 **Look**
-- Cream paper, ink and a lime accent, set in JetBrains Mono. Follows the system dark mode.
+- Cream paper, ink and a vermilion orange accent, set in JetBrains Mono. Follows the system dark mode.
 
 ## Screenshots
 

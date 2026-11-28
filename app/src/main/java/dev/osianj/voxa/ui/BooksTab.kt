@@ -163,7 +163,7 @@ fun BooksTab(vm: VoxaViewModel, ps: PlayerUiState, onOpenShow: (Show) -> Unit) {
                         Box {
                             Artwork(book.artworkUrl, Modifier.fillMaxWidth().aspectRatio(1f), corner = 8.dp, contentDescription = book.title)
                             Box(
-                                Modifier.align(Alignment.BottomEnd).padding(8.dp).size(36.dp).clip(CircleShape).background(Lime),
+                                Modifier.align(Alignment.BottomEnd).padding(8.dp).size(36.dp).clip(CircleShape).background(Accent),
                                 contentAlignment = Alignment.Center,
                             ) {
                                 Icon(
@@ -223,7 +223,7 @@ private fun resumeTarget(chapters: List<Episode>): Episode? {
 private fun ProgressLine(stat: BookStat?) {
     val f = stat?.fraction ?: 0f
     Box(Modifier.fillMaxWidth().height(3.dp).clip(RoundedCornerShape(2.dp)).background(MaterialTheme.colorScheme.outlineVariant)) {
-        if (f > 0f) Box(Modifier.fillMaxWidth(f).height(3.dp).background(Lime))
+        if (f > 0f) Box(Modifier.fillMaxWidth(f).height(3.dp).background(Accent))
     }
     val label = when {
         stat == null || stat.totalSec <= 0 -> ""
@@ -246,7 +246,7 @@ private fun Notice(title: String, body: String, action: String? = null, onAction
         if (action != null) {
             Spacer(Modifier.size(24.dp))
             Box(
-                Modifier.clip(RoundedCornerShape(50)).background(Lime).clickable(onClick = onAction).padding(horizontal = 22.dp, vertical = 12.dp),
+                Modifier.clip(RoundedCornerShape(50)).background(Accent).clickable(onClick = onAction).padding(horizontal = 22.dp, vertical = 12.dp),
             ) { Text(action, color = Ink, style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold) }
         }
     }

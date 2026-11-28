@@ -163,7 +163,7 @@ fun PlayerScreen(
                 },
                 colors = SliderDefaults.colors(
                     thumbColor = MaterialTheme.colorScheme.onSurface,
-                    activeTrackColor = Lime,
+                    activeTrackColor = Accent,
                     inactiveTrackColor = MaterialTheme.colorScheme.outlineVariant,
                 ),
                 modifier = Modifier.padding(top = 20.dp),
@@ -192,7 +192,7 @@ fun PlayerScreen(
                     Modifier
                         .size(76.dp)
                         .clip(CircleShape)
-                        .background(Lime)
+                        .background(Accent)
                         .border(1.5.dp, MaterialTheme.colorScheme.outline, CircleShape)
                         .clickable { if (ps.isPlaying) c.pause() else c.play() },
                     contentAlignment = Alignment.Center,
@@ -420,7 +420,7 @@ private fun SkipTimeButton(forward: Boolean, seconds: Int, onPick: (Int) -> Unit
 @Composable
 private fun ToggleIcon(icon: ImageVector, on: Boolean) {
     Box(
-        Modifier.size(24.dp).clip(CircleShape).then(if (on) Modifier.background(Lime) else Modifier),
+        Modifier.size(24.dp).clip(CircleShape).then(if (on) Modifier.background(Accent) else Modifier),
         contentAlignment = Alignment.Center,
     ) {
         Icon(icon, null, tint = if (on) Ink else MaterialTheme.colorScheme.onSurface, modifier = Modifier.size(if (on) 18.dp else 24.dp))

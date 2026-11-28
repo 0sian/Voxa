@@ -268,7 +268,7 @@ private fun Hero(show: Show, isBook: Boolean, onSubscribedClick: () -> Unit, onS
             Row(
                 Modifier
                     .clip(CircleShape)
-                    .background(Lime)
+                    .background(Accent)
                     .border(1.dp, MaterialTheme.colorScheme.outline, CircleShape)
                     .clickable(onClick = onSubscribedClick)
                     .padding(horizontal = 16.dp, vertical = 10.dp),
@@ -344,7 +344,7 @@ private fun ShowEpisodeRow(
                 if (downloadFraction != null) {
                     LinearProgressIndicator(
                         progress = { downloadFraction },
-                        color = Lime,
+                        color = Accent,
                         modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
                     )
                 } else if (!ep.played && ep.positionMs > 0 && ep.durationSec > 0) {
@@ -420,7 +420,7 @@ private fun SettingsTab(
                 checked = showHidden,
                 onCheckedChange = onShowHidden,
                 colors = SwitchDefaults.colors(
-                    checkedTrackColor = Lime,
+                    checkedTrackColor = Accent,
                     checkedThumbColor = Ink,
                     checkedBorderColor = MaterialTheme.colorScheme.outline,
                 ),

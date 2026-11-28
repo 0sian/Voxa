@@ -204,7 +204,7 @@ private fun PodcastsTab(
                 Box(
                     Modifier
                         .clip(RoundedCornerShape(8.dp))
-                        .background(if (alpha) Lime else androidx.compose.ui.graphics.Color.Transparent)
+                        .background(if (alpha) Accent else androidx.compose.ui.graphics.Color.Transparent)
                         .clickable { alpha = !alpha; prefs.edit().putBoolean("home_alpha", alpha).apply() }
                         .padding(horizontal = 10.dp, vertical = 6.dp)
                 ) {
@@ -437,7 +437,7 @@ private fun AddRssCard(onClick: () -> Unit) {
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Box(
-            Modifier.size(40.dp).clip(CircleShape).background(Lime)
+            Modifier.size(40.dp).clip(CircleShape).background(Accent)
                 .border(1.dp, MaterialTheme.colorScheme.outline, CircleShape),
             contentAlignment = Alignment.Center,
         ) { Icon(Icons.Filled.Add, null, tint = Ink) }
@@ -519,7 +519,7 @@ private fun EpisodesTab(
                         progress[ep.id]?.let { f ->
                             LinearProgressIndicator(
                                 progress = { f },
-                                color = Lime,
+                                color = Accent,
                                 modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
                             )
                         }
@@ -555,7 +555,7 @@ private fun AddRssDialog(onDismiss: () -> Unit, onAdd: suspend (String) -> Unit)
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
                     enabled = !busy,
                 )
-                if (busy) LinearProgressIndicator(Modifier.fillMaxWidth().padding(top = 12.dp), color = Lime)
+                if (busy) LinearProgressIndicator(Modifier.fillMaxWidth().padding(top = 12.dp), color = Accent)
             }
         },
         confirmButton = {

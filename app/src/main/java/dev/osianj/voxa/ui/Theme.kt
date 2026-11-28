@@ -8,7 +8,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 /** Accent from the mock: used for the selected pill, play button and progress. Always paired with Ink text. */
-val Lime = Color(0xFFC9EB4A)
+val Accent = Color(0xFFFF5A1F)
 val Ink = Color(0xFF1C1B17)
 
 private val Paper = Color(0xFFEEE6D4)
@@ -16,9 +16,9 @@ private val PaperDeep = Color(0xFFE5DCC6)
 
 private val LightScheme = lightColorScheme(
     primary = Ink, onPrimary = Paper,
-    primaryContainer = Lime, onPrimaryContainer = Ink,
+    primaryContainer = Accent, onPrimaryContainer = Ink,
     secondary = Ink, onSecondary = Paper,
-    tertiary = Lime, onTertiary = Ink,
+    tertiary = Accent, onTertiary = Ink,
     background = Paper, onBackground = Ink,
     surface = Paper, onSurface = Ink,
     surfaceVariant = PaperDeep, onSurfaceVariant = Color(0xFF6E6858),
@@ -35,9 +35,9 @@ private val Cream = Color(0xFFEDE6D3)
 
 private val DarkScheme = darkColorScheme(
     primary = Cream, onPrimary = DarkPaper,
-    primaryContainer = Lime, onPrimaryContainer = Ink,
+    primaryContainer = Accent, onPrimaryContainer = Ink,
     secondary = Cream, onSecondary = DarkPaper,
-    tertiary = Lime, onTertiary = Ink,
+    tertiary = Accent, onTertiary = Ink,
     background = DarkPaper, onBackground = Cream,
     surface = DarkPaper, onSurface = Cream,
     surfaceVariant = DarkPaperDeep, onSurfaceVariant = Color(0xFF9E9884),

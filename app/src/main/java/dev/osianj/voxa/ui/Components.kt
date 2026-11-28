@@ -76,7 +76,7 @@ fun PillTab(label: String, selected: Boolean, onClick: () -> Unit) {
             .clip(CircleShape)
             .then(
                 if (selected) Modifier
-                    .background(Lime)
+                    .background(Accent)
                     .border(BorderStroke(1.dp, MaterialTheme.colorScheme.outline), CircleShape)
                 else Modifier
             )
@@ -113,7 +113,7 @@ fun UnderlineTabs(tabs: List<String>, selected: Int, onSelect: (Int) -> Unit) {
                     )
                     Box(
                         Modifier.fillMaxWidth().height(3.dp)
-                            .background(if (i == selected) Lime else Color.Transparent)
+                            .background(if (i == selected) Accent else Color.Transparent)
                     )
                 }
             }

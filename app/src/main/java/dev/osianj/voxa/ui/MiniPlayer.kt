@@ -107,7 +107,7 @@ fun MiniPlayer(ps: PlayerUiState, onOpen: () -> Unit, onDismiss: () -> Unit) {
                         .clip(CircleShape)
                         .background(MaterialTheme.colorScheme.outlineVariant),
                 ) {
-                    Box(Modifier.fillMaxWidth(fraction).fillMaxHeight().background(Lime))
+                    Box(Modifier.fillMaxWidth(fraction).fillMaxHeight().background(Accent))
                 }
             }
         }
