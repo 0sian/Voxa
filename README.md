@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="132" alt="Voxa icon" />
-
-# Voxa
-
-**A deliberately simple podcast app, with a bookshelf for your audiobooks.**
+<img src="docs/banner.png" alt="Voxa: a deliberately simple podcast app, with a bookshelf for your audiobooks" />
 
 Paste a feed URL. Your shows live in the order you choose. No search, no browse, no recommendations, no social.
 
